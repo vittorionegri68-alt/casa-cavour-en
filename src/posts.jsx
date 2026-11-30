@@ -1,14 +1,14 @@
 // ─────────────────────────────────────────────────────────────────────────────
-// posts.js — Blog articles for Casa Cavour (English version)
+// posts.js: Blog articles for Casa Cavour (English version)
 //
 // How to add a new article:
 // 1. Copy one of the blocks below
 // 2. Change id, title, date, category, summary and content
-// 3. Save — the article appears automatically in the Blog section
+// 3. Save, the article appears automatically in the Blog section
 // ─────────────────────────────────────────────────────────────────────────────
  
 export const posts = [
- // ── NEW POST — Giro d'Italia Cervia 2026 ──────────────────────────────────
+ // ── NEW POST: Giro d'Italia Cervia 2026 ──────────────────────────────────
   // Add this block to the posts[] array in src/posts.js
   // Also upload src/assets/Cervia_1.png and src/assets/Cervia_2.png to GitHub
 

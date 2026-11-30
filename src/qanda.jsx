@@ -1,10 +1,10 @@
 // ─────────────────────────────────────────────────────────────────────────────
-// qanda.jsx — Questions & Answers for Casa Cavour (English version)
+// qanda.jsx: Questions & Answers for Casa Cavour (English version)
 //
 // How to add a new question:
 // 1. Copy one of the blocks below
 // 2. Change id, domanda and risposta
-// 3. Save — the Q&A appears automatically in the section
+// 3. Save, the Q&A appears automatically in the section
 // ─────────────────────────────────────────────────────────────────────────────
 
 export const qanda = [
